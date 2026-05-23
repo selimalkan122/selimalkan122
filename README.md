@@ -29,10 +29,4 @@ I am a **Computer Science student** at **Dokuz Eylül University**  with a focus
 *   Implemented **BG-NBD** and **Gamma-Gamma** models for CLTV prediction.
 *   Performed **K-Means Clustering** and RFM analysis for customer personas.
 
----
-
-### 📫 Connect with Me
-*   **LinkedIn:** [linkedin.com/in/selimalkan](www.linkedin.com/in/selim-esad-alkan)
-*   **Email:** [alkanselimesad@gmail.com](mailto:alkanselimesad@gmail.com)
-*   **Links:** [Kaggle]([https://www.kaggle.com/](https://www.kaggle.com/)) | [LeetCode](https://leetcode.com/problemset/) | [Google Scholar]([https://scholar.google.com/](https://scholar.google.com/citations?user=hK1c_mwAAAAJ&hl=tr))
 
