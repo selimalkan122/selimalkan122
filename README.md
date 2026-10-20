@@ -1,10 +1,10 @@
-# Hello, I'm Selim Esad Alkan 👋
+# Hello, I'm Selim Esad Alkan 
 
 Final-year **Computer Science** student at **Dokuz Eylül University**, focused on **Data Science** and **Machine Learning**.
 I like building end-to-end ML systems, from SQL and feature engineering to tracked experiments and a served model, and I try to back every design decision with data.
 
-- 🔭 **Current focus:** Customer analytics, NLP with transformers, and shipping models behind clean APIs
-- 🎯 **Looking for:** Junior Data Scientist / ML Engineer roles
+-  **Current focus:** Customer analytics, NLP with transformers, and shipping models behind clean APIs
+-  **Looking for:** Junior Data Scientist / ML Engineer roles
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-selim--esad--alkan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/selim-esad-alkan)
 [![Kaggle](https://img.shields.io/badge/Kaggle-selimalkan12-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/selimalkan12)
@@ -13,7 +13,7 @@ I like building end-to-end ML systems, from SQL and feature engineering to track
 
 ---
 
-## 🛠️ Technical Toolbox
+##  Technical Toolbox
 
 | Category            | Tools & Technologies                                        |
 |:--------------------|:------------------------------------------------------------|
@@ -26,7 +26,7 @@ I like building end-to-end ML systems, from SQL and feature engineering to track
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### [Churn Prediction System (SQL to API)](https://github.com/selimalkan122/churn-prediction-system)
 
